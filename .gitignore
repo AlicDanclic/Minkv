@@ -1,0 +1,18 @@
+# Rust
+/target
+Cargo.lock
+
+# 项目特定的持久化文件（建议不要入库）
+store.json
+test_store.json
+kv_store.json
+my_data.json
+test.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store

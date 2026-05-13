@@ -1,0 +1,24 @@
+[package]
+name = "minkv"
+version = "0.3.0"
+edition = "2021"
+repository = "https://github.com/AlicDanclic/Minkv"
+homepage = "https://github.com/AlicDanclic/Minkv"
+description = "一个轻量级持久化键值存储，支持内存和文件后端，提供 CLI 和 TCP 服务器"
+license = "MIT"
+readme = "README.md"
+keywords = ["kv", "key-value", "cli", "server", "persistence"]
+categories = ["command-line-utilities", "database-implementations"]
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+clap = { version = "4", features = ["derive"] }
+
+[dev-dependencies]
+tempfile = "3.0"
+criterion = "0.5"
+
+[[bench]]
+name = "benchmark"
+harness = false
